@@ -1,5 +1,8 @@
 # Novedades de Cronada
 
+## 1.6.2 — noviembre 2026
+- Arreglado: a veces la compra de Cronada Pro y Restaurar compra no respondían hasta reiniciar la app. Ahora, si Google Play no contesta, te avisa.
+
 ## 1.6.1 — octubre 2026
 - Arreglos y mejoras de estabilidad.
 
