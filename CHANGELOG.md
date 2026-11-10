@@ -1,5 +1,8 @@
 # Novedades de Cronada
 
+## 1.6.1 — octubre 2026
+- Arreglos y mejoras de estabilidad.
+
 ## 1.6.0 — octubre 2026
 - Cronada ahora es toda gratis: Competencia y Exportar a PDF y CSV ya no piden Pro.
 - Para sostener la app aparece un anuncio chico en Alumnos, Historial, el detalle de las sesiones y la calculadora. Nunca en el cronómetro: ahí no hay nada que se pueda tocar sin querer.
