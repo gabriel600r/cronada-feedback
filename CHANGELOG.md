@@ -1,5 +1,14 @@
 # Novedades de Cronada
 
+## 1.7.0 — diciembre 2026
+- El cronómetro ahora funciona como el del teléfono: Iniciar, Parcial, Detener y Restablecer, siempre en el mismo lugar.
+- Series: cada una arranca sola. Ya no hace falta tocar Parcial para largar la siguiente.
+- Con un solo Parcial, un nadador te muestra por dónde debería ir cada alumno. Si lo tocás al llegar, el Historial guarda cada serie por separado.
+- El alumno, los metros y el estilo se eligen al guardar.
+- El reloj ya no vuelve a cero en cada parcial. Si te gustaba así, prendelo en Ajustes. Ahí también está el modo oscuro.
+- Historial, Alumnos, Competencia y Calculadora, más fáciles de leer.
+- ¿Te falta algo? Contámelo desde el menú, en «Enviar una idea o un problema».
+
 ## 1.6.2 — noviembre 2026
 - Arreglado: a veces la compra de Cronada Pro y Restaurar compra no respondían hasta reiniciar la app. Ahora, si Google Play no contesta, te avisa.
 

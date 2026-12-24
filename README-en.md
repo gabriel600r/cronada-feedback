@@ -26,15 +26,18 @@ Cronada is the swimming stopwatch for coaches and swim teachers. Time several la
 ## ⏱️ Lane stopwatch
 
 - Start all lanes at once or one by one, and stop them the same way
-- Big LAP and STOP buttons, and each action vibrates differently: you can tell them apart without looking
-- The split stays frozen for a few seconds and the clock goes back to zero for the next lap
-- Stopped a lane by mistake? RESUME keeps counting as if it had never stopped
-- Swimmer and stroke per lane
+- Works like the one on your phone: Start, Lap, Stop and Reset, always in the same place
+- Big buttons, and each action vibrates differently: you can tell them apart without looking
+- The total keeps running and the laps stay in sight
+- Stopped a lane by mistake? Resume keeps counting as if it had never stopped
+- A figure on each lane rope shows where the swimmer should be
+- Swimmer, distance and stroke are picked when you save
 
 ## 🔁 Interval sets
 
 - Set up a series in one tap: for example, 150 m every 4 minutes
-- Countdown per lane, with an alert before each send-off
+- Countdown per lane, with an alert before each send-off, and the next set starts by itself
+- Tap Lap when they arrive and the time of each set is saved
 
 ## 📲 The time, always in sight
 
@@ -57,7 +60,7 @@ Cronada is the swimming stopwatch for coaches and swim teachers. Time several la
 ## 🏅 Competition mode
 
 - Events with name, stroke and distance
-- Results with podium, and relays with splits
+- Results with podium and how far behind each one finished
 
 ## 📄 Export
 
@@ -85,7 +88,7 @@ The free version shows a small ad on lists, details and the calculator. **Never 
 
 - **Your swimmers and your times never leave your phone:** they are stored only on your device
 - No user accounts
-- Internet for in-app purchases (Google Play Billing) and, in the free version, for Google AdMob ads
+- Internet for in-app purchases (Google Play Billing), for what you choose to send me from “Send an idea or a problem” and, in the free version, for Google AdMob ads
 - With Cronada Pro, no ads are loaded
 
 📄 [Full Privacy Policy](PRIVACY_POLICY.md) · 📝 [What's new (Spanish)](CHANGELOG.md)
@@ -94,7 +97,7 @@ The free version shows a small ad on lists, details and the calculator. **Never 
 
 ## 💬 Feedback and support
 
-Found a bug? Have a suggestion? Open an issue!
+Found a bug? Have a suggestion? Tell me from the app, in the menu › “Send an idea or a problem”, or open an issue.
 
 👉 [Open an issue](https://github.com/gabriel600r/cronada-feedback/issues/new)
 
