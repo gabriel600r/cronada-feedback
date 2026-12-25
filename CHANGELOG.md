@@ -1,5 +1,9 @@
 # Novedades de Cronada
 
+## 1.7.1 — diciembre 2026
+- Cronada ahora abre en el idioma de tu teléfono, castellano o inglés. Lo cambiás cuando quieras en Ajustes.
+- Arreglado: en inglés, la barra de las series y la pantalla de inicio tenían partes en castellano.
+
 ## 1.7.0 — diciembre 2026
 - El cronómetro ahora funciona como el del teléfono: Iniciar, Parcial, Detener y Restablecer, siempre en el mismo lugar.
 - Series: cada una arranca sola. Ya no hace falta tocar Parcial para largar la siguiente.
