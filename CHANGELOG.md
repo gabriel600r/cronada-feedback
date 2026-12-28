@@ -1,5 +1,9 @@
 # Novedades de Cronada
 
+## 1.7.2 — diciembre 2026
+- ¿Querés ver el parcial en grande y el total más chico, abajo? Prendé «Mostrar el parcial en grande» en Ajustes. Con varios carriles, cada uno muestra su parcial.
+- Es el ajuste que antes se llamaba «Volver a cero en cada parcial»: con ese nombre no se entendía.
+
 ## 1.7.1 — diciembre 2026
 - Cronada ahora abre en el idioma de tu teléfono, castellano o inglés. Lo cambiás cuando quieras en Ajustes.
 - Arreglado: en inglés, la barra de las series y la pantalla de inicio tenían partes en castellano.
