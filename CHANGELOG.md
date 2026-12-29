@@ -1,5 +1,9 @@
 # Novedades de Cronada
 
+## 1.7.3 — diciembre 2026
+- «Detener si me olvido» ahora corta a la hora que elegiste aunque el teléfono esté bloqueado o la app se haya cerrado. Antes, a veces seguía corriendo.
+- ¿Se la querés recomendar a otro profe? «Compartir Cronada», en el menú, ahora manda una imagen con todo lo que hace la app.
+
 ## 1.7.2 — diciembre 2026
 - ¿Querés ver el parcial en grande y el total más chico, abajo? Prendé «Mostrar el parcial en grande» en Ajustes. Con varios carriles, cada uno muestra su parcial.
 - Es el ajuste que antes se llamaba «Volver a cero en cada parcial»: con ese nombre no se entendía.
